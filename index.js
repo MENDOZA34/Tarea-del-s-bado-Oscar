@@ -14,7 +14,7 @@ app.use('/', mainRouter);
 app.use('/productos', require('./src/routes/productos.router'));
 app.use('/usuarios', require('./src/routes/usuarios.router'));
 app.use('/procesos', require('./src/routes/procesos.router')); 
-
+app.use('/categorias', require('./src/routes/categorias.router')); 
 
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => console.log(`http://localhost:${PORT}`));
